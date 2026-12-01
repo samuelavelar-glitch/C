@@ -1,0 +1,19 @@
+#include <stdio.h>
+
+ 
+ int calculos(){
+    int resu; 
+     
+   return resu;
+ }
+ void menu(){
+       printf("ola\n");
+     
+ }
+
+int main()
+{
+    menu();
+
+    return 0;
+}
